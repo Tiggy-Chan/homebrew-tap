@@ -7,22 +7,22 @@ class AgyPro < Formula
   on_macos do
     on_arm do
       url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-darwin-arm64"
-      sha256 "b98474f965134b95924b631308c870f581c36a4643277c0400a5ff00469ef3f2"
+      sha256 "6269821849b5a290649d996d5bf804503295c94c55de7e44846b0d3bddd9e35f"
     end
     on_intel do
       url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-darwin-amd64"
-      sha256 "243412c2707f2c37b171338de9c12e71971cdb300f3eef3e761ed170e153de3e"
+      sha256 "0c13ffeede1619bb7a9bb3896ce05629b66791d2f90a61c389c153cde681a19e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-linux-arm64"
-      sha256 "b14d07562a424ce37c85a93f6cf01247f0cedaa6d345bc50fbfa17079871c56e"
+      sha256 "9fb8d9aaed8d12066e306d6abd216055b46f6dd5086df1d3b7c893fbafd0c978"
     end
     on_intel do
       url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-linux-amd64"
-      sha256 "219d4b37fa2a665a0ac66688789c97be5472af13dea3ec4c5c93eecd72078ed7"
+      sha256 "875abc0a409166bc7048da36859d92c0d3666a95b988b582eb37f983729eefa3"
     end
   end
 
