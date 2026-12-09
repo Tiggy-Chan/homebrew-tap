@@ -1,28 +1,28 @@
 class AgyPro < Formula
   desc "Zero-interruption multi-account pool, seamless 429 hot-swap & live session monitor for Antigravity CLI (agy)"
   homepage "https://github.com/Tiggy-Chan/agy-pro"
-  version "0.1.1"
+  version "0.1.7"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.1/agy-pro-darwin-arm64"
-      sha256 "45ae2a0bb4c0e9cd04e22a636d473a26a2edf8ab82d3abdd2b8131642ea0dd1f"
+      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.7/agy-pro-darwin-arm64"
+      sha256 "5d4182c699f0041c7d2ebfa314998fe2b705d7ee50f553f89b997a7706333d6d"
     end
     on_intel do
-      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.1/agy-pro-darwin-amd64"
-      sha256 "7b77dd41bfda1d8de1e51ef65a4c4d78cb9fe0e9a12c2f18a4cd18d6fb66519b"
+      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.7/agy-pro-darwin-amd64"
+      sha256 "e4ff3eb14a6c2f997a3df6985ffa69fdc97697c443fc9ed8aa26512aaacc0ca8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.1/agy-pro-linux-arm64"
-      sha256 "5d01a6152dd90e18731211aad75babf2e17cada37e6330ff265990eeb3b83553"
+      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.7/agy-pro-linux-arm64"
+      sha256 "1195aa892afefbee41cebfda225b822588b4435d08718618b85494809fb40260"
     end
     on_intel do
-      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.1/agy-pro-linux-amd64"
-      sha256 "bc767294ab596872e4fca2e62af847d1c3927c7e33cf60ba225daba79464ead1"
+      url "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.7/agy-pro-linux-amd64"
+      sha256 "c9fe00cf26267fb70e7a883109c75810f3b16e5f3a013af0cbb7e03284a5d207"
     end
   end
 
